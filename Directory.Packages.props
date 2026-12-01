@@ -52,10 +52,10 @@
     <PackageVersion Include="RandN" Version="0.5.0" />
     <PackageVersion Include="StyleCop.Analyzers.Unstable" Version="1.2.0.556" />
     <PackageVersion Include="System.CommandLine" Version="3.0.0" />
-    <PackageVersion Include="System.IO.Abstractions" Version="23.0.1" />
+    <PackageVersion Include="System.IO.Abstractions" Version="23.1.0" />
     <PackageVersion
       Include="System.IO.Abstractions.TestingHelpers"
-      Version="23.0.1"
+      Version="23.1.0"
     />
     <PackageVersion Include="System.Numerics.Tensors" Version="11.0.0" />
     <PackageVersion
