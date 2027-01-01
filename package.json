@@ -5,15 +5,15 @@
   "devDependencies": {
     "@edge-runtime/vm": "^5.0.0",
     "@types/jquery": "^4.0.1",
-    "@types/node": "^26.6.6",
-    "@types/serviceworker": "^0.0.210",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/node": "^26.6.12",
+    "@types/serviceworker": "^0.0.211",
+    "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.1",
     "cheerio": "^1.2.0",
     "jquery": "^4.1.0",
-    "jsdom": "^31.0.1",
-    "prettier": "^3.10.1",
-    "typescript": "^7.0.2",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.1"
   },
   "prettier": {
